@@ -1,0 +1,222 @@
+/* ===== Ma Petite Ferme — design tokens ===== */
+:root {
+    --forest: #2F4A34;
+    --forest-light: #4C6B4F;
+    --forest-pale: #E4ECE2;
+    --wheat: #D9A441;
+    --wheat-light: #F1CD7E;
+    --clay: #B5482F;
+    --parchment: #F3ECD8;
+    --parchment-card: #FFFDF6;
+    --ink: #2B2620;
+    --ink-soft: #5B5347;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'Work Sans', 'Segoe UI', sans-serif;
+    --font-hand: 'Caveat', cursive;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: var(--parchment);
+    color: var(--ink);
+    font-family: var(--font-body);
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ===== Top navigation ===== */
+.site-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 60px;
+    background: var(--parchment);
+    border-bottom: 3px solid var(--forest);
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: inline-block;
+    background: var(--forest);
+    color: var(--parchment-card);
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    padding: 12px 26px;
+    border-radius: 999px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-links a:hover {
+    background: var(--wheat);
+    color: var(--ink);
+    transform: translateY(-2px);
+}
+
+/* ===== Hero ===== */
+.hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(180deg, rgba(28, 26, 20, 0.25) 0%, rgba(28, 26, 20, 0.75) 100%),
+        url("img/fondd.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 640px;
+    padding: 0 90px;
+    color: #FDFBF4;
+}
+
+.eyebrow {
+    font-family: var(--font-hand);
+    font-size: 26px;
+    color: var(--wheat-light);
+    display: block;
+    margin-bottom: 6px;
+}
+
+.hero h1 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 1.08;
+    margin: 0 0 20px;
+}
+
+.hero h1 em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--wheat-light);
+}
+
+.hero .lead {
+    font-size: 20px;
+    line-height: 1.5;
+    color: #F1EDE0;
+    margin: 0 0 32px;
+    max-width: 460px;
+}
+
+.cta {
+    display: inline-block;
+    background: var(--clay);
+    color: #FFF8EE;
+    font-weight: 600;
+    font-size: 17px;
+    padding: 16px 32px;
+    border-radius: 6px;
+    box-shadow: 0 6px 0 #7C3120;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta:hover {
+    transform: translateY(3px);
+    box-shadow: 0 3px 0 #7C3120;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    background: var(--forest);
+    color: var(--forest-pale);
+    padding: 70px 60px 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.2fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-col h2 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--wheat-light);
+    margin: 0 0 18px;
+}
+
+.footer-col p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--forest-pale);
+}
+
+.logo2 {
+    width: 90px;
+    margin-bottom: 16px;
+    filter: brightness(0) invert(1);
+    opacity: 0.92;
+}
+
+.social-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.social-links li {
+    border-bottom: 1px solid rgba(244, 240, 226, 0.15);
+}
+
+.social-links a {
+    display: block;
+    padding: 10px 0;
+    font-size: 15px;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.social-links a:hover {
+    color: var(--wheat-light);
+    padding-left: 6px;
+}
+
+.contact-line {
+    margin: 0 0 10px;
+    font-size: 15px;
+}
+
+.contact-line a { color: var(--wheat-light); }
+
+.map {
+    border-radius: 8px;
+    margin-top: 10px;
+    filter: sepia(15%) saturate(85%);
+}
+
+.footer-bottom {
+    text-align: center;
+    font-family: var(--font-hand);
+    font-size: 20px;
+    color: var(--wheat-light);
+    margin: 50px 0 0;
+    opacity: 0.85;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .site-nav { flex-direction: column; gap: 16px; padding: 18px 24px; }
+    .hero-content { padding: 0 24px; }
+    .hero h1 { font-size: 42px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .site-footer { padding: 50px 24px 24px; }
+}

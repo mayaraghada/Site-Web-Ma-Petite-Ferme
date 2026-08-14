@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation en ligne - Ma Petite Ferme</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_reservation.css">
+</head>
+<body>
+    <header class="page-nav">
+        <a class="home-link" href="page_acceuil.html">🏠︎ Accueil</a>
+        <img class="logo" src="img/logo.png" alt="Logo Ma Petite Ferme">
+    </header>
+
+    <section class="hero-form">
+        <div class="hero-form-intro">
+            <span class="eyebrow">Réservation</span>
+            <h1>Réservez votre journée<br>et profitez d'une expérience inoubliable</h1>
+        </div>
+
+        <form class="booking-card">
+            <div class="field-row">
+                <div class="field">
+                    <label>Nom &amp; Prénom</label>
+                    <input type="text" name="text1" placeholder="Entrer votre nom et prénom">
+                </div>
+                <div class="field">
+                    <label>Adresse</label>
+                    <input type="text" name="text2" placeholder="Entrer votre adresse">
+                </div>
+            </div>
+            <div class="field-row">
+                <div class="field">
+                    <label>Num de Telephone</label>
+                    <input type="text" name="text6" placeholder="+216 99 999 999">
+                </div>
+                <div class="field">
+                    <label>Adresse email</label>
+                    <input type="email" name="text7" placeholder="Entrer un adresse email valide">
+                </div>
+            </div>
+            <div class="field-row">
+                <div class="field">
+                    <label>Nombre d'adultes</label>
+                    <input type="text" name="text3">
+                </div>
+                <div class="field">
+                    <label>Nombre d'enfants</label>
+                    <input type="text" name="text4">
+                </div>
+            </div>
+            <div class="field full">
+                <label>Date de Réservation</label>
+                <input type="date" name="text5">
+            </div>
+            <input class="submit" type="submit" name="submit" value="Confirmer ma réservation">
+        </form>
+    </section>
+</body>
+</html>
